@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman A4 Landscape dengan Background</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            background-image: url('bg-sertif.jpg');
+            background-size: cover;
+            background-position: center;
+            width: 29.7cm;
+            height: 21cm;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border: 2px solid #000000;
+            position: relative;
+        }
+
+        @page {
+            size: A4 landscape;
+            margin: 0;
+        }
+
+        @media print {
+
+            body,
+            html {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+                overflow: hidden;
+            }
+
+            .container {
+                box-shadow: none;
+                border: none;
+                width: 100%;
+                height: 100%;
+            }
+
+            .namapembeli {
+                position: absolute;
+                top: 46%;
+                left: 40%;
+                transform: translate(-50%, -50%);
+                font-size: 2em;
+                color: #000000;
+                text-align: center;
+            }
+
+            .tglpasang {
+                position: absolute;
+                top: 53%;
+                left: 47%;
+                transform: translate(-50%, -50%);
+                font-size: 2em;
+                color: #000000;
+                text-align: center;
+            }
+            .nmproduct {
+                position: absolute;
+                top: 60%;
+                left: 40%;
+                transform: translate(-50%, -50%);
+                font-size: 2em;
+                color: #000000;
+                text-align: center;
+            }
+            .noseri {
+                position: absolute;
+                top: 70%;
+                left: 35%;
+                transform: translate(-50%, -50%);
+                font-size: 2em;
+                color: #000000;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Konten halaman Anda di sini -->
+        <p class="namapembeli">Nama Pembeli</p>
+        <p class="tglpasang">20/01/2024</p>
+        <p class="nmproduct">Nama Product</p>
+        <p class="noseri">Nomor Seri</p>
+    </div>
+</body>
+
+</html>

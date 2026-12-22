@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+    background-color: #f0f0f0;
+
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.container {
+    background-image: url('sertif2.jpg');
+    background-size: cover;
+    background-position: center;
+    border: none;
+    width: 100%;
+    height: 100%;
+}
+
+
+@page {
+    size: A4 landscape;
+    margin: 0;
+}
+
+@media print {
+
+    body,
+    html {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    .container {
+        box-shadow: none;
+        border: none;
+        width: 100%;
+        height: 100%;
+    }
+
+    .namapembeli {
+        font-size: 2em;
+        color: #494f58;
+    }
+
+    .tglpasang {
+        font-size: 2em;
+        color: #494f58;
+    }
+
+    .masaaktif {
+        font-size: 2em;
+        color: #494f58;
+    }
+
+    .nmproduct {
+        font-size: 2em;
+        color: #494f58;
+    }
+
+    .noseri {
+        font-size: 2em;
+        color: #494f58;
+    }
+
+    .dv1 {
+        position: fixed;
+        top: 40%;
+        /* left: 47%; */
+        margin-left: 32%;
+        height: 40px;
+        width: 800px;
+        /* background-color: red; */
+
+    }
+
+    .dv2 {
+        position: fixed;
+        top: 47%;
+        /* left: 47%; */
+        margin-left: 40%;
+        height: 40px;
+        width: 800px;
+        /* background-color: red; */
+
+    }
+
+    .dv3 {
+        position: fixed;
+        top: 56%;
+        /* left: 47%; */
+        margin-left: 37%;
+        height: 40px;
+        width: 800px;
+        /* background-color: red; */
+
+    }
+
+    .dv4 {
+        position: fixed;
+        top: 63%;
+        /* left: 47%; */
+        margin-left: 32%;
+        height: 40px;
+        width: 800px;
+        /* background-color: red; */
+
+    }
+
+    .dv5 {
+        position: fixed;
+        top: 70%;
+        /* left: 47%; */
+        margin-left: 30%;
+        height: 40px;
+        width: 800px;
+        /* background-color: red; */
+
+    }
+}
